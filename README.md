@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 Developer | 🎓 Bachelor Student<br><br>💡 About Me<br><br> 💻 Passionate about building full-stack web applications<br> ⚡ Currently working on MERN stack and Spring Boot projects<br> 📊 Running a YouTube channel **Mj Mausam 2.0**<br> 🧠 Interested in system design, performance optimization & data security<br><br> 🛠️ Tech Stack<br><br>* **Frontend:** HTML, CSS, JavaScript, React<br>* **Backend:** Node.js, Express.js, Spring Boot<br>* **Database:** MongoDB, MySQL, PostgreSQL<br>* **Tools:** Git, GitHub, VS Code, Postman<br><br> 📈 Goals<br><br> Become a top full-stack developer<br> Build scalable and secure web apps<br><br>⭐ "Code. Trade. Build. Repeat."<br>
+🚀 Developer | 🎓 Bachelor Student<br><br> 💻 Passionate about building full-stack web applications<br> ⚡ Currently working on MERN stack and Spring Boot projects<br> 📊 Running a YouTube channel **Mj Mausam 2.0**<br> 🧠 Interested in system design, performance optimization & data security<br><br> 🛠️ Tech Stack<br><br>**Frontend:** HTML, CSS, JavaScript, React<br>**Backend:** Node.js, Express.js, Spring Boot<br>**Database:** MongoDB, MySQL, PostgreSQL<br>**Tools:** Git, GitHub, VS Code, Postman<br><br> 📈 Goals<br><br> Become a top full-stack developer<br> Build scalable and secure web apps<br><br>⭐ "Code. Trade. Build. Repeat." ⭐<br>
 
 
 ## 🌐 Socials:
